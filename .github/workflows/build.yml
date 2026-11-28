@@ -18,3 +18,25 @@ jobs:
         with:
           name: apk
           path: PhoneBooster/app/build/outputs/apk/debug/*.apk
+device fps boost
+fps = 120.0
+lag = 0
+freezes = 0 
+fps on minimum graphics 120.0
+fps on maximum graphics = 120.0
+remove CPU heating 
+Script/Engine.Engine]
+bSmoothFrameRate=True
+bUseFixedFrameRate=True
+FixedFrameRate=120
+SmoothedFrameRateRange=120
+MinDesiredFrameRate=120
+FrameRateLimit=120
+FrameRateLimit=120.0
+GetFrameRateLimit=120.0
+SetFrameRateLimit=120.0
+
+[/Script/Engine.GameUserSettings]
+FrameRateLimit=120.0
+GetFrameRateLimit=120.0
+SetFrameRateLimit=120.0
